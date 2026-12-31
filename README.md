@@ -5,11 +5,11 @@
 <p align="center"><strong>Un sistema editoriale per scrivere romanzi con un modello linguistico<br>senza perdere la voce dell'autore né il filo della storia.</strong></p>
 
 <p align="center">
-<img alt="Versione" src="https://img.shields.io/badge/versione-7.8.2-b5532c">
-<img alt="Test" src="https://img.shields.io/badge/test-40%20superati-2f6f73">
-<img alt="Python" src="https://img.shields.io/badge/python-3.10%2B%20%C2%B7%20solo%20stdlib-555">
-<img alt="Lingua" src="https://img.shields.io/badge/lingua-italiano-555">
-<img alt="Licenza" src="https://img.shields.io/badge/licenza-proprietaria-1f2328">
+<img alt="versione 7.8.2" src="badges/versione.svg">
+<img alt="test 40 superati" src="badges/test.svg">
+<img alt="python 3.10+ · solo stdlib" src="badges/python.svg">
+<img alt="lingua italiano" src="badges/lingua.svg">
+<img alt="licenza proprietaria" src="badges/licenza.svg">
 </p>
 
 ---
@@ -18,19 +18,75 @@ BookForge è una *skill* per assistenti basati su modelli linguistici: un insiem
 
 È progettato, scritto e validato da Simone Macelloni, autore di narrativa e giornalista, come strumento per il proprio lavoro di scrittura e come progetto di AI engineering.
 
-**Documentazione pubblica** · [Esempio di continuità](docs/panoramica.md) · [Note metodologiche](docs/NOTE_METODOLOGICHE.md) · [BookForge Studio](https://github.com/Simus100/bookforge-studio-docs)
+**Documentazione pubblica** · [Capacità editoriali](#dal-primo-capitolo-alla-quarta-di-copertina) · [Ciclo editoriale](#il-ciclo-editoriale) · [Valutazione](#valutazione-della-versione-corrente) · [Note metodologiche](docs/NOTE_METODOLOGICHE.md) · [BookForge Studio](https://github.com/Simus100/bookforge-studio-docs)
 
 > Il codice sorgente e la skill sono riservati. Per richiedere l’accesso scrivi a [admin@universalis.it](mailto:admin@universalis.it).
 
 ## Il problema
 
-Un modello linguistico scrive bene una pagina. Un romanzo è un'altra cosa: centinaia di pagine scritte in decine di sessioni, ognuna delle quali parte senza memoria della precedente. Lì emergono tre difetti strutturali.
+Un modello linguistico scrive bene una pagina. Un romanzo è un'altra cosa: centinaia di pagine scritte in decine di sessioni, spesso con un contesto incompleto. Lì emergono tre difetti strutturali.
 
 | Difetto | Come si manifesta | Risposta di BookForge |
 |---|---|---|
 | **Deriva della voce** | Dopo qualche capitolo la prosa scivola verso lo stile medio del modello | Campioni di voce approvati, profilo StyleDNA a 12 assi, baseline stilometrica ancorata a un corpus |
 | **Perdita di continuità** | Fatti contraddetti, personaggi che sanno cose che non dovrebbero sapere, promesse dimenticate | Stato di progetto in JSON validato, canone distinto da ipotesi e credenze, conoscenze attribuite a ogni personaggio |
 | **Prosa generica** | Immagini di repertorio, spiegazioni superflue, dialoghi che passano informazioni, finali con la morale | Una dottrina di mestiere ricavata da manuali di scrittura e dalla ricerca sulla narrativa generata, applicata in stesura e in revisione |
+
+## Dal primo capitolo alla quarta di copertina
+
+**Ada consegna al fratello quella che lui crede sia l’unica chiave del faro. Quattro capitoli dopo apre la porta da sola.** È una svista, una bugia o il primo indizio che esiste una seconda chiave? La risposta cambia il modo di scrivere entrambi i capitoli. Seguiamo questo [esempio di continuità](docs/panoramica.md) lungo il lavoro sul romanzo.
+
+### Progettare la storia e scegliere chi la racconta
+
+Partendo da una premessa, BookForge aiuta a sviluppare una scaletta, individuare i passaggi in cui cambia la posta in gioco e distribuire le rivelazioni. Puoi lavorare alla struttura di un volume oppure restringere la domanda a un singolo gesto.
+
+Se il primo capitolo segue il fratello, il lettore vede Ada sfilare una chiave dal mazzo e può credere alle sue parole. Se segue Ada, che sa di averne un’altra, occorre decidere quanto del suo pensiero rendere visibile. Cambiare il punto di vista modifica il patto con il lettore già nella prima pagina.
+
+### Scrivere scene e dialoghi
+
+Puoi chiedere una prima stesura, proseguire una scena interrotta o confrontare due modi di chiuderla. Il lavoro sui dialoghi riguarda anche ciò che i personaggi cercano di ottenere tacendo, cambiando argomento o facendo una domanda.
+
+> «È l’unica?»<br>
+> Ada gli chiuse le dita intorno alla chiave. «Tienila tu.»
+
+Qui il fratello ha ricevuto la chiave e il lettore ha sentito la domanda. Ada ha evitato di rispondere. Se vuoi che il lettore possa accusarla di aver mentito, basta farle dire «Sì». La scelta di una sillaba cambia le possibilità del quinto capitolo.
+
+### Dare una voce al libro e riconoscerne le variazioni
+
+BookForge parte da pagine che l’autore riconosce come proprie. **StyleDNA** descrive il profilo stilistico su dodici assi. La stilometria permette di confrontare un nuovo brano con i campioni approvati e di scegliere quali scostamenti rileggere.
+
+Un capitolo di frasi brevissime può sembrare distante dal resto del romanzo. Nella scena in cui il fratello sale al faro senza fiato, quel ritmo potrebbe essere precisamente ciò che serve. Puoi conservarlo e intervenire solo dove la stessa cadenza si ripete per abitudine.
+
+### Tenere insieme personaggi, mondo e cronologia
+
+La Bibbia raccoglie i riferimenti del romanzo. Il registro di progetto permette di distinguere gli eventi confermati dalle convinzioni dei personaggi e dalle possibilità ancora aperte. Questa distinzione torna utile anche per le regole del mondo narrativo e per la continuità fra volumi.
+
+| Alla fine del primo capitolo | Che cosa puoi dare per acquisito |
+|---|---|
+| Fatto confermato | Ada ha consegnato una chiave al fratello. |
+| Convinzione del fratello | Ada non può più entrare nel faro. |
+| Informazione del lettore | Ada ha eluso la domanda. |
+| Ipotesi dell’autore | Potrebbe esistere una copia della chiave. |
+| Decisione ancora aperta | Quando e attraverso quale personaggio rivelare come Ada sia entrata. |
+
+### Revisionare su più scale
+
+| Se il dubbio riguarda… | Puoi chiedere a BookForge di… |
+|---|---|
+| **La struttura** | Ripercorrere gli indizi che preparano il ritorno al faro e individuare una rivelazione troppo anticipata. |
+| **La scena** | Verificare chi ha visto la consegna e quali azioni successive dipendono da quella conoscenza. |
+| **Il dialogo** | Provare una versione in cui il fratello insiste e una in cui accetta il silenzio di Ada. |
+| **La frase** | Segnalare le parole che spiegano un gesto già chiaro e proporre un taglio circoscritto. |
+
+### Riprendere un progetto dopo una pausa
+
+Con il registro e i file del libro a disposizione, puoi ricostruire l’ultima versione accettata, rileggere le decisioni aperte e scegliere il prossimo passaggio. Lo stato strutturato in JSON serve ai controlli. La vista Markdown consente all’autore di rileggere le informazioni come un documento. **Conserva anche i capitoli originali** perché il registro può contenere soltanto i riferimenti ai file.
+
+### Preparare la presentazione del libro
+
+Una sinossi editoriale può svelare come Ada sia entrata. Una quarta di copertina può fermarsi alla luce che il fratello vede accendersi in cima al faro, con la chiave ancora in tasca. BookForge aiuta a preparare entrambi i testi e a organizzare i materiali descrittivi per la pubblicazione, anche su Amazon KDP. Il livello di dettaglio dipende dal destinatario e dalle rivelazioni che l’autore vuole riservare alla lettura.
+
+Per vedere come organizzare e spostare queste scene in un’interfaccia, esplora la [Regia di BookForge Studio](https://github.com/Simus100/bookforge-studio-docs#regia-del-libro).
 
 ## In numeri
 
@@ -75,7 +131,7 @@ La dottrina separa due momenti. In stesura il modello riceve solo indicazioni po
 
 <p align="center"><img src="assets/stato.svg" alt="Il testo passa da bozza a revisionato ad accettato; le informazioni sono classificate come canone, ipotesi, credenza, conoscenza, regola" width="100%"></p>
 
-Un assistente non ricorda nulla fra una sessione e l'altra. BookForge non finge il contrario: la continuità passa per file che si possono verificare.
+BookForge affida la continuità a file verificabili, così l’autore può riprendere il progetto anche quando cambia assistente.
 
 - Ogni revisione accettata è un file nuovo, con hash SHA-256.
 - Il salvataggio controlla la revisione attesa, usa un lock, conserva un backup e sostituisce il JSON in modo atomico.
